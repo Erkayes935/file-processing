@@ -1,0 +1,299 @@
+{
+  "info": {
+    "_postman_id": "594f3bbc-b5c1-46ed-8d0b-33a1708334f1",
+    "name": "Nodewave",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "6939896"
+  },
+  "item": [
+    {
+      "name": "cek npx",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3150/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"test@mail.com\",\r\n  \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3150/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "upload files",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoidGVzdEBtYWlsLmNvbSIsImlhdCI6MTc3Njc4NDI2MiwiZXhwIjoxNzc2ODcwNjYyfQ.L5Tzxa5RxCgqoo6d3Z98f0hSkprZn600djPj0cQcD8U",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3150/files/upload",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "files",
+            "upload"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get files by pagination",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoidGVzdEBtYWlsLmNvbSIsImlhdCI6MTc3Njc4MjU3NSwiZXhwIjoxNzc2ODY4OTc1fQ.9rPNPH8cqWs_U_qmdG_kwl4frnEnmAr7BbgJWOqeaVw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3150/files?page=1&limit=10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "files"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "limit",
+              "value": "10"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get all files",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoidGVzdEBtYWlsLmNvbSIsImlhdCI6MTc3Njc4MjAzMSwiZXhwIjoxNzc2ODY4NDMxfQ.D_DEYTw1IXe_FMsY7comnhNjQOOu3xQUUINrVyCZ78k",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3150/files",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "files"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get files by search",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoidGVzdEBtYWlsLmNvbSIsImlhdCI6MTc3Njc4MjU3NSwiZXhwIjoxNzc2ODY4OTc1fQ.9rPNPH8cqWs_U_qmdG_kwl4frnEnmAr7BbgJWOqeaVw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3150/files?search=dummy&status=DONE",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "files"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "dummy"
+            },
+            {
+              "key": "status",
+              "value": "DONE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register new acc",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"new@mail.com\",\r\n  \"password\": \"newacc\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3150/auth/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "retry",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoidGVzdEBtYWlsLmNvbSIsImlhdCI6MTc3Njc4NjA2MCwiZXhwIjoxNzc2ODcyNDYwfQ.GOPAs7HopcUdmBaGwDB5NRNoLvFcy_2jbXKwapTXO-U",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3150/files/1/retry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "files",
+            "1",
+            "retry"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get files by failed",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoidGVzdEBtYWlsLmNvbSIsImlhdCI6MTc3Njc4NjA2MCwiZXhwIjoxNzc2ODcyNDYwfQ.GOPAs7HopcUdmBaGwDB5NRNoLvFcy_2jbXKwapTXO-U",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3150/files?status=FAILED",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3150",
+          "path": [
+            "files"
+          ],
+          "query": [
+            {
+              "key": "status",
+              "value": "FAILED"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
